@@ -1,2 +1,3 @@
 my game is about:
-dogging a ball if you get hit you will loose a life but when you go up difficulty you will have less lives and one extra ball. 
+dogging a ball if you get hit you will die less balls for difficulty easy medium hard 
+and you will have to enter your name and difficulty at the satart . 
